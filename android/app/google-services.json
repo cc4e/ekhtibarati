@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "479739726889",
+    "project_id": "ekhtibarativ1",
+    "storage_bucket": "ekhtibarativ1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:479739726889:android:a2a45e328f09c393e32038",
+        "android_client_info": {
+          "package_name": "com.example.ekhtibarati"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAGabP0y9uX8YqO_LImr_emho4jUV3IKEQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
